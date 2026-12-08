@@ -2,6 +2,19 @@
 
 A polished idle/clicker game where you flip coins, build streaks, buy upgrades, and climb through three tiers of power.
 
+## Play instantly (no install needed)
+
+Just open this file in any browser:
+
+**→ [play.html](https://github.com/3skAp3/Coin-Clicker/blob/main/play.html)**
+
+### How to play right now:
+1. Click the link above
+2. Click the **⋯** (three dots) button → **Download** / **View raw**
+3. Open the downloaded `play.html` file in Chrome, Edge, or Firefox
+
+That’s it. No Node, no `npm install`, nothing required.
+
 ## Features
 
 - **Three difficulty modes**: Easy (costs ÷2), Normal, Hard (costs ×2)
@@ -13,25 +26,18 @@ A polished idle/clicker game where you flip coins, build streaks, buy upgrades, 
 - **Minecraft-style splash texts** on the title screen
 - Beautiful themed UI that changes color per mode and tier
 
-## Play locally
+## For developers (Vite version)
+
+If you want the full source + hot reload:
 
 ```bash
+git clone https://github.com/3skAp3/Coin-Clicker.git
+cd Coin-Clicker
 npm install
 npm run dev
 ```
 
-Then open the URL Vite prints (usually http://localhost:5173).
-
-## Build for production
-
-```bash
-npm run build
-```
-
-The `dist/` folder can be deployed to GitHub Pages, Netlify, Vercel, etc.
-
 ## Tech
 
-- React 19 + TypeScript
-- Vite
-- Motion (Framer Motion)
+- **Standalone version** (`play.html`): pure HTML + React + Framer Motion loaded from CDN
+- **Dev version**: React 19 + TypeScript + Vite + Motion
